@@ -1,0 +1,100 @@
+people	log, vyakti
+man	aadamii, puruss, imsaan, maanav
+building	imaarat, bhavan, bilddimg, samracanaa
+sit	baitthanaa, baitth
+table	mez, ddeska, ttebal, maij, mej, taalikaa
+stand	khaddaa, tthaharanaa
+room	kamaraa, kakssa, sthaan, jagah, kottharii
+tree	pedd, vrkssa, brkssa
+field	khet, maidaan, kssetra, kaaryakssetra, phiildda
+white	safed, saphed, shvet, dhaval, goraa
+water	paanii, jal, niir, toy, vaari
+woman	aurat, mahilaa, strii
+mountain	pahaadd, parvat, giri, shail, acal
+chair	kursii, pad
+black	kaalaa, kaalak, blaik, kaalaaka
+large	baddaa, vishaal, badde
+bridge	pul, brij, setu, pulom, ddaim
+train	ttren, relagaaddii, relave
+park	paarka
+bed	bistar, palamg, caarapaaii, bistarem, sone kaa sthaan
+car	kaar, gaaddii, vaahan, mottar, otto
+red	laal, arunn, raktim, surkha, taamra
+kitchen	rasoii, kican, bhojan, rasoiighar, paakagrh
+road	saddak, rodd, raastaa
+house	haaus, ghar, makaan
+track	ttraik, pattarii
+garden	bagiicaa, udyaan, baag
+walk	calanaa, ttahalanaa, ghum, jaate
+snow	barpha, him, tussaar, himapaat
+boat	naav, naukaa, kishtii, ddomgii, jalayaan
+night	raat, raatri, nishaa, rajanii
+wooden	lakaddii
+flower	phuul, pusspa, kusum, suman, prasuun
+baseball	besabol, besabolsa
+tower	miinaar, ttaavar, shikhar, stambh
+old	puraanaa, vrddha, buuddhaa, praaciin,
+river	nadii, saritaa, nad, dhaaraa, jaladhaaraa, nahar, naalaa
+golf	golfa, golpha
+city	shahar, nagar, shaharii
+street	saddak, galii, raastaa
+church	carca, girajaaghar, girajaa, matth, mamdir
+sky	aakaash, aasamaan, gagan, nabh, ambar
+blue	niilaa, niil, nilaa, bluu
+green	haraa, harit, haraabharaa, kaccaa, paryaavaranniiy
+store	dukaan, sttor
+beach	tatt, kinaaraa, biic
+play	khelanaa, naattak, abhinay, kriiddaa, khel
+food	khaanaa, bhojan
+pool	puul, taalaab
+rock	patthar, rok, cattttaan, cattttaane, cattttaa
+horse	ghoddaa, ashva, hay, turamg, vaaji
+station	stteshan, kemdra
+body	shariir, deh, kaayaa, ta, badan
+forest	jamgal, van, arannya, kaanan, vanom
+desk	ddeska, kaaryasthal, ttebal, maij, mej, taalikaa
+window	khiddakii, jharokhaa
+wall	diivaar, bhitti, praaciir, paradaa, avarodh
+truck	ttrak, maalagaaddii, gaaddii
+sign	nishaan, saain, borddaa
+tall	uumcaa
+young	yuvatti, javaan, yuvak
+boy	laddakaa, baalak, yuvak, baccii, baccaa
+fire	aag, phaayar
+fish	machalii, matsya, miin, jalacar, machalii jaati
+fountain	phavvaaraa, phavaaraa, jharanaa, phaaumtten, phavaar
+small	chottaa, chotte
+ride	savaar, calaanaa, savaarii, caddhanaa
+door	dvaar, pravesh, phaattak, daravaajaa
+plant	paudhaa, paudhe, vanaspati, plaamtt
+bus	bas
+statue	muurti, pratimaa, muurtiyaam, stuup, monyuumemtt
+person	vyakti, imsaan, maanav, aadamii, jan
+yellow	piilaa, piit, haridraabh, sunaharaa, haldii ramg
+ski	skiim, skii, skiin
+stage	mamc, manyca, sttej, ramgamamc
+desert	registaan, marusthal, registaanii, registhaan
+ocean	saagar, samudra
+run	dauddanaa, bhaaganaa, calanaa
+brick	iimtt, patthar
+ring	amguutthii, gheraa, rimg
+castle	kilaa, mahal, palais, kaisttal, kaisal
+restaurant	resttoremtt, resttraamtt, ddaayanimg, ddaainimg, resttoraamtt
+girl	laddakii, baalikaa, kanyaa, baccii, baccaa
+ice	barpha, barphiilaa, aais, aaiis
+alley	galii, galiyaam, raastaa, saddak, elii,
+bowling	bolimg, boleimg
+ruin	khamddahar, barbaad karanaa
+sun	suuraj, suurya, ravi
+shoe	juutaa
+hold	pakaddanaa, rokanaa, sambhaalanaa, haath
+closet	alamaarii, kottharii
+wind	vimdd, pavan, vaayu, vimddamil, havaaii
+dirt	mittttii, gamdagii, dhuul, mail, kiicadd
+grass	ghaas
+bamboo	baams, baamsom, bambuu, baimbuu
+dock	godii, ghaatt, plettaphorma, ddok, kinaaraa
+parking	paarkimg
+cockpit	kokapitt, kopitt, kokavitt, jahaaj, plen
+tent	tambuu, ttemtt, kaimp
+sink	simk, dduubanaa, naalii

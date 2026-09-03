@@ -1,0 +1,100 @@
+baseball	field	player	bat
+beach	people	sandy	stand
+bed	room	hospital	bedroom
+black	white	building
+blue	sky	field	train
+boat	water	people	dock
+body	water	bridge	large
+bowling	alley	people	man
+boy	young	stand	sit
+brick	building	large	red
+bridge	river	train	water
+building	large	brick	white
+bus	seat	people	sit
+car	park	building	parking
+castle	river
+chair	table	room	sit
+child	classroom	sit
+church	white	steeple
+city	street	night
+classroom	child	chair	sit
+clock	building	tower	large
+closet	clothe	walk	shoe
+construction	site	crane	worker
+desert	rock	sand	road
+desk	sit	computer	chair
+dining	room	table	chair
+dirt	road	tree	forest
+dog	sit	water	jump
+door	blue	building	glass
+field	baseball	tree	green
+fire	truck	park	red
+fish	coral	aquarium	yellow
+flower	garden	purple	yellow
+food	kitchen	table	man
+forest	bamboo	tree	path
+fountain	night	garden	courtyard
+garden	flower	plant	statue
+girl	stand	little	sit
+golf	course	man	tree
+grass	field	tall	green
+green	field	train	grass
+hold	man	woman	baby
+horse	ride	track	field
+house	white	tree	red
+ice	skate	cream	people
+kitchen	cabinet	white	stove
+large	building	people	room
+machine	washing	man	white
+man	stand	sit	woman
+middle	field	island	tower
+mountain	road	snow
+night	light	white	black
+ocean	cliff	iceberg
+old	bridge	field	building
+park	car	truck	fire
+people	sit	table
+person	stand	ski	mountain
+plant	garden	flower	purple
+play	man	people	hockey
+pool	room	swimming	table
+red	building	telephone	white
+restaurant	table	people	sit
+ride	horse	surfboard	wave
+river	bridge	people
+road	dirt	tree	mountain
+rock	formation	desert	water
+room	table	chair	living
+ruin	city	old	ancient
+run	track	stream	horse
+sign	building	motel	neon
+sit	people	table	man
+ski	person	people	mountain
+sky	blue	field	wheat
+small	field	plane	red
+snow	mountain	people
+stage	man	stand	play
+stand	man	woman	people
+station	train	gas	subway
+statue	man	garden	stand
+store	stand	woman	man
+street	people	walk	city
+sun	shine	tree
+table	chair	sit	room
+tall	building	grass	field
+tent	desert	stand
+tower	water	clock	building
+track	train	travel	run
+train	track	station	travel
+tree	field	road	forest
+truck	fire	park	red
+walk	people	street	man
+wall	room	stone
+water	body	tower	boat
+white	black	building
+wind	turbine	field	sky
+window	room	display	large
+woman	stand	man	sit
+wooden	bridge	room	cabinet
+yellow	train	flower	station
+young	boy	girl	man

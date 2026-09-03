@@ -1,0 +1,34 @@
+# Input Files
+input_json: manifests/PlacesHindi100k_train-processed-max7s_dev+english.json
+input_embs: null # embeddings for speech utterances (need to precompute them)
+input_vocab: manifests/dev_vocab-max7s.txt # english vocabulary with translations for target language (e.g. Hindi) - used for evaluation
+input_cooc: manifests/dev_co-oc.txt # top co-occurring words for each word in the vocabulary - used for SNM only
+vad: manifests/vad_hindi_100k.json
+
+# Method
+method: cfa
+filtering: nm # positive, nm (negative mining), snm (semantic negative mining)
+mode: tag2text+blip2+coco # asr, tags, etc. Depending on the fields in captions/asr transcript
+lang: hindi
+
+# DFA Params (DUSTED method)
+th_dusted: 3
+gamma: 0.2
+gap: 1
+frame_step: 0.02
+
+# Post-Processing Params
+# Multiple values can be specified for tuning
+th_local_list: [0.5, 0.6, 0.7]
+th_global_list: [0.5, 0.6, 0.7]
+min_duration_local_list: [0.0, 0.2]
+min_duration_global_list: [0.0, 0.2]
+onset_list: [0, 0.1]
+offset_list: [0, 0.1] 
+
+# Output files
+save_dir: results_exp
+alignment_dir: ${save_dir}/alignments_${method}_${lang}_${filtering}-${mode}
+results_dir: ${save_dir}/results_${method}_${lang}_${filtering}-${mode}
+
+save_disk_retrieved_segs: false # Optional, whether to save the retrieved segments to disk (can be large)
